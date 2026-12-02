@@ -1,0 +1,22 @@
+==============================================
+Name    : Saksham Khandelwal
+Roll No : ADD-YOUR-ROLL-NUMBER
+Date    : Wed Dec  2 18:58:06 UTC 2026
+==============================================
+
+[CPU]
+Model        : 12th Gen Intel(R) Core(TM) i3-1215U
+Logical CPUs : 8
+Cores/socket : 4
+
+[MEMORY]
+Total : 3.7Gi
+Used  : 421Mi
+
+[TOP 3 PROCESSES BY CPU]
+PID      USER       CPU%   COMMAND
+1297     saksham    0.0    awk
+1296     saksham    0.0    head
+1295     saksham    0.0    sort
+
+Report generated successfully.
