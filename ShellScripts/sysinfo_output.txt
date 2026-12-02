@@ -1,7 +1,7 @@
 ==============================================
 Name    : Saksham Khandelwal
-Roll No : ADD-YOUR-ROLL-NUMBER
-Date    : Wed Dec  2 18:58:06 UTC 2026
+Roll No : 2601730170
+Date    : Wed Dec  2 19:00:36 UTC 2026
 ==============================================
 
 [CPU]
@@ -11,12 +11,12 @@ Cores/socket : 4
 
 [MEMORY]
 Total : 3.7Gi
-Used  : 421Mi
+Used  : 420Mi
 
 [TOP 3 PROCESSES BY CPU]
 PID      USER       CPU%   COMMAND
-1297     saksham    0.0    awk
-1296     saksham    0.0    head
-1295     saksham    0.0    sort
+2732     root       4.5    (udev-worker)
+2731     root       4.3    (udev-worker)
+2730     root       4.3    (udev-worker)
 
 Report generated successfully.
