@@ -27,3 +27,16 @@ My Beginner Developer Ecosystem Portfolio for CSE103 at K.R. Mangalam University
 - [Backup demo](Screenshots/backup_demo.png)
 - [GitHub profile](Screenshots/github_profile.png)
 - [LinkedIn profile](Screenshots/linkedin_profile.png)
+
+## Profiles
+
+- [My GitHub profile](https://github.com/saksham505-web)
+- [My LinkedIn profile](https://www.linkedin.com/in/saksham-khandelwal-753379431/)
+
+## Screenshot previews
+
+![Backup script success message](Screenshots/backup_demo.png)
+
+![GitHub profile page](Screenshots/github_profile.png)
+
+![LinkedIn profile page](Screenshots/linkedin_profile.png)
