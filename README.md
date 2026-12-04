@@ -24,6 +24,9 @@ My Beginner Developer Ecosystem Portfolio for CSE103 at K.R. Mangalam University
 
 ## Screenshots
 
+- [Linux command outputs](Screenshots/linux_commands.png)
+- [API commands and output](Screenshots/api_commands.png)
+- [Git commit history](Screenshots/git_log.png)
 - [Backup demo](Screenshots/backup_demo.png)
 - [GitHub profile](Screenshots/github_profile.png)
 - [LinkedIn profile](Screenshots/linkedin_profile.png)
@@ -34,6 +37,12 @@ My Beginner Developer Ecosystem Portfolio for CSE103 at K.R. Mangalam University
 - [My LinkedIn profile](https://www.linkedin.com/in/saksham-khandelwal-753379431/)
 
 ## Screenshot previews
+
+![Linux command outputs](Screenshots/linux_commands.png)
+
+![API commands and output](Screenshots/api_commands.png)
+
+![Git commit history](Screenshots/git_log.png)
 
 ![Backup script success message](Screenshots/backup_demo.png)
 
