@@ -21,4 +21,6 @@
 
 ## Certification goal
 
-HackerRank Python (Basic), before the end of Semester 2.
+NPTEL Programming in Python (if offered), before the end of Semester 2.
+
+Already earned: HackerRank Python (Basic), December 2026.
